@@ -18,3 +18,16 @@ View your app in AI Studio: https://ai.studio/apps/d8b67739-7a14-4659-b5e9-09dcd
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+
+## Android APK
+
+This repo includes a native Android WebView wrapper for Friday in the `app/` Gradle module. The Android app loads the configured Friday deployment URL from `app/src/main/res/values/strings.xml` and requests camera, microphone, location, and notification permissions for the assistant experience.
+
+Build a debug APK with:
+
+```bash
+npm run android:assemble
+```
+
+See [Android_Studio_Guide.md](Android_Studio_Guide.md) for Android Studio setup, deployment URL configuration, and emulator notes.
