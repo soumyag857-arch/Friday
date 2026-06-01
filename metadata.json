@@ -1,0 +1,11 @@
+{
+  "name": "Remix: Friday - AI OS Assistant",
+  "description": "An intelligent, witty, and powerful cyber assistant with full mobile control center simulation and hologram HUD.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
