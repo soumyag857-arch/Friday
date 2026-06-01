@@ -63,21 +63,21 @@ const DEFAULT_CONNECTIONS: CodingConnection[] = [
 
 export default function VisualCoding({ onExecuteCommand }: VisualCodingProps) {
   const [nodes, setNodes] = useState<CodingNode[]>(() => {
-    const saved = localStorage.getItem("zoya_visual_nodes");
+    const saved = localStorage.getItem("friday_visual_nodes") || localStorage.getItem("zoya_visual_nodes");
     return saved ? JSON.parse(saved) : DEFAULT_NODES;
   });
 
   const [connections, setConnections] = useState<CodingConnection[]>(() => {
-    const saved = localStorage.getItem("zoya_visual_connections");
+    const saved = localStorage.getItem("friday_visual_connections") || localStorage.getItem("zoya_visual_connections");
     return saved ? JSON.parse(saved) : DEFAULT_CONNECTIONS;
   });
 
   useEffect(() => {
-    localStorage.setItem("zoya_visual_nodes", JSON.stringify(nodes));
+    localStorage.setItem("friday_visual_nodes", JSON.stringify(nodes));
   }, [nodes]);
 
   useEffect(() => {
-    localStorage.setItem("zoya_visual_connections", JSON.stringify(connections));
+    localStorage.setItem("friday_visual_connections", JSON.stringify(connections));
   }, [connections]);
 
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);

@@ -5,13 +5,13 @@ export function processCommand(command: string): {
 } {
   const rawLower = command.toLowerCase().trim();
   
-  // Clean command by stripping optional 'zoya' prefix triggers to handle user sentences smoothly
+  // Clean command by stripping optional 'friday' prefix triggers to handle user sentences smoothly
   let lowerCmd = rawLower
-    .replace(/^(zoya|hey zoya|ok zoya|please zoya|listen zoya|hi zoya|zoya please|zoya open|zoya launch)\s+/, "")
+    .replace(/^(friday|hey friday|ok friday|please friday|listen friday|hi friday|friday please|friday open|friday launch)\s+/, "")
     .trim();
 
   // If the command is just trigger name, return default empty
-  if (lowerCmd === "zoya" || lowerCmd === "hey zoya") {
+  if (lowerCmd === "friday" || lowerCmd === "hey friday") {
     return { action: "", isBrowserAction: false };
   }
 

@@ -881,6 +881,7 @@ export default function App() {
 
           {/* Sassy Transcriptions & Logs List */}
           <div 
+            id="friday-messages-viewer"
             ref={messagesContainerRef}
             className="flex-1 w-full overflow-y-auto scrollbar-hide space-y-3 mb-4 pr-1"
           >

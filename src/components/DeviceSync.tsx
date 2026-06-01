@@ -206,7 +206,7 @@ export default function DeviceSync() {
     const scrollAmount = direction === "up" ? -300 : 300;
     
     const elementsToScroll = [
-      document.getElementById("zoya-messages-viewer"),
+      document.getElementById("friday-messages-viewer"),
       document.getElementById("messages-chat-viewport"),
       document.querySelector(".overflow-y-auto")
     ];
