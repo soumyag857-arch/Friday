@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Friday Assistant</string>
+    <!-- Change this to your deployed Friday web server when building a release APK. -->
+    <string name="friday_app_url">https://ais-pre-cmyu4aio2q75f6p4c6w7ej-942528898824.asia-southeast1.run.app</string>
+</resources>

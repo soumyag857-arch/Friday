@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.Friday" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/friday_cyan</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@color/friday_background</item>
+        <item name="android:navigationBarColor">@color/friday_background</item>
+    </style>
+</resources>
